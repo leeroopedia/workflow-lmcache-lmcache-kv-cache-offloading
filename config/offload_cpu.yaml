@@ -1,0 +1,10 @@
+# LMCache KV Cache Offloading Configuration — CPU Backend
+#
+# Offloads KV cache from GPU VRAM to host CPU RAM.
+# This is the fastest offload target but is limited by available system memory.
+
+chunk_size: 256            # Tokens per cache chunk (must be power of 2)
+local_cpu: true            # Enable CPU RAM storage backend
+max_local_cpu_size: 5.0    # Maximum CPU cache size in GB
+local_disk: null           # Disk backend disabled
+max_local_disk_size: 0     # (unused when disk is disabled)

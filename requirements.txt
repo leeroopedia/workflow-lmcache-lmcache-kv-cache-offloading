@@ -1,0 +1,6 @@
+vllm>=0.7.0
+lmcache>=0.2.0
+torch>=2.0.0
+pyyaml>=6.0
+openai>=1.0.0
+transformers>=4.40.0

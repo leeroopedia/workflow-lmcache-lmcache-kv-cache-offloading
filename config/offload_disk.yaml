@@ -1,0 +1,10 @@
+# LMCache KV Cache Offloading Configuration — Disk Backend
+#
+# Offloads KV cache from GPU VRAM to local disk.
+# Higher capacity than CPU RAM but with increased retrieval latency.
+
+chunk_size: 256                    # Tokens per cache chunk (must be power of 2)
+local_cpu: false                   # Disable CPU RAM storage backend
+max_local_cpu_size: 5.0            # CPU buffer size in GB (used as staging area)
+local_disk: "file://local_disk/"   # Local disk path for cache storage
+max_local_disk_size: 10.0          # Maximum disk cache size in GB
